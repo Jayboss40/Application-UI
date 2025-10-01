@@ -1,0 +1,256 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* -- Designing the avatar -- */
+.team-member1-avatar-container,
+.team-member2-avatar-container,
+.team-member3-avatar-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.team-member1-avatar-container img,
+.team-member2-avatar-container img,
+.team-member3-avatar-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* -- Designing the body of the UI -- */
+
+.application-ui-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background-color: #101828;
+  font-family: "Roboto", sans-serif;
+}
+
+.application-ui-main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 4rem;
+  max-width: 700px;
+}
+
+.ui-top-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.add-send-invite-container {
+  width: 100%;
+  height: auto;
+}
+
+.added-team-members-container {
+  width: 100%;
+  height: auto;
+  padding-bottom: 0.75rem;
+  border-bottom: #1e293b 1px solid;
+}
+
+.add-send-invite-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.team-icon-container {
+  width: 60px;
+  height: 60px;
+  color: #545c6c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.team-icon-container .material-symbols-outlined {
+  font-size: 60px;
+}
+
+.team-member-content-container {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.add-team-member-container h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #ffffff;
+}
+
+.add-team-members-bodycopy-container p {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* --- Input + Button --- */
+.team-input-button-container {
+  display: flex;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+.team-input {
+  width: 100%;
+  height: auto;
+  padding: 0.6rem;
+  border: 1px solid #374151;
+  border-radius: 0.375rem;
+  background: #1e293b;
+  color: #e5e7eb;
+  margin: 0 8px 0 0;
+}
+
+.send-invite-button {
+  width: fit-content;
+  min-width: 120px;
+  text-align: center;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  background: #432dd7;
+  color: white;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+.ui-bottom-content {
+  width: 100%;
+  height: auto;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
+.added-team-members-container p {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 0.5rem;
+}
+
+/* --- Team Members --- */
+
+.team-members-list-container {
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.team-member1-container,
+.team-member2-container,
+.team-member3-container {
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  justify-content: space-between;
+  border-bottom: 1px solid #292f3a;
+}
+
+.team-member-name-role {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.team-member-name-avatar-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.team-member1-name-title-container,
+.team-member2-name-title-container,
+.team-member3-name-title-container {
+  width: 100%;
+  height: auto;
+}
+
+.team-member1-name-container,
+.team-member2-name-container,
+.team-member3-name-container {
+  width: 100%;
+  height: auto;
+}
+
+.team-member1-name-container p,
+.team-member2-name-container p,
+.team-member3-name-container p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f9fafb;
+}
+
+.team-member1-title-container,
+.team-member2-title-container,
+.team-member3-title-container {
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.75rem;
+}
+
+.team-member1-title-container p,
+.team-member2-title-container p,
+.team-member3-title-container p {
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  color: #9ca3af;
+}
+
+.team-member1-add-invite-container,
+.team-member2-add-invite-container,
+.team-member3-add-invite-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.team-member1-add-icon-container,
+.team-member2-add-icon-container,
+.team-member3-add-icon-container {
+  width: 24px;
+  height: auto;
+  color: #9ca3af;
+}
+
+.team-member1-invite-text-container,
+.team-member2-invite-text-container,
+.team-member3-invite-text-container {
+  font-size: 0.875rem;
+  color: #f9fafb;
+  width: fit-content;
+  height: auto;
+}
+
+.team-member1-invite-text-container p,
+.team-member2-invite-text-container p,
+.team-member3-invite-text-container p {
+  font-size: 0.875rem;
+  color: #f9fafb;
+  max-width: 120px;
+}
